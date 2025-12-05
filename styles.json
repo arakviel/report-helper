@@ -1,0 +1,637 @@
+{
+    "template_info": {
+        "name": "example.dotx",
+        "version": "1.0",
+        "extracted_at": "2025-12-04T20:19:01.603106+00:00",
+        "extracted_by": "python-docx-constructor-style-extractor"
+    },
+    "styles": {
+        "default_styles": {
+            "default_paragraph_style": "Normal",
+            "default_character_style": "Default Paragraph Font",
+            "default_table_style": "Table Caption",
+            "default_list_style": "List Paragraph"
+        },
+        "paragraph_styles": {
+            "Normal": {
+                "name": "Normal",
+                "based_on": null,
+                "next_paragraph_style": "Normal",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "paragraph_format": {
+                    "alignment": "justify",
+                    "line_spacing": 1.5,
+                    "line_spacing_rule": "1.5line",
+                    "space_before": 0,
+                    "space_after": 0,
+                    "first_line_indent": 42.53,
+                    "left_indent": 0,
+                    "right_indent": 0
+                },
+                "border": {
+                    "top": null,
+                    "bottom": null,
+                    "left": null,
+                    "right": null,
+                    "between": null
+                }
+            },
+            "Heading 1": {
+                "name": "Heading 1",
+                "based_on": "Normal",
+                "next_paragraph_style": "Normal",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": true,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "paragraph_format": {
+                    "alignment": "center",
+                    "line_spacing": 1.5,
+                    "line_spacing_rule": "1.5line",
+                    "space_before": 0,
+                    "space_after": 0,
+                    "first_line_indent": 0,
+                    "left_indent": 0,
+                    "right_indent": 0
+                },
+                "border": {
+                    "top": null,
+                    "bottom": null,
+                    "left": null,
+                    "right": null,
+                    "between": null
+                }
+            },
+            "Heading 2": {
+                "name": "Heading 2",
+                "based_on": "Normal",
+                "next_paragraph_style": "Normal",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": true,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "paragraph_format": {
+                    "alignment": "center",
+                    "line_spacing": 1.5,
+                    "line_spacing_rule": "1.5line",
+                    "space_before": 0,
+                    "space_after": 0,
+                    "first_line_indent": 0,
+                    "left_indent": 0,
+                    "right_indent": 0
+                },
+                "border": {
+                    "top": null,
+                    "bottom": null,
+                    "left": null,
+                    "right": null,
+                    "between": null
+                }
+            },
+            "Heading 3": {
+                "name": "Heading 3",
+                "based_on": "Normal",
+                "next_paragraph_style": "Normal",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": true,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "paragraph_format": {
+                    "alignment": "center",
+                    "line_spacing": 1.5,
+                    "line_spacing_rule": "1.5line",
+                    "space_before": 0,
+                    "space_after": 0,
+                    "first_line_indent": 0,
+                    "left_indent": 0,
+                    "right_indent": 0
+                },
+                "border": {
+                    "top": null,
+                    "bottom": null,
+                    "left": null,
+                    "right": null,
+                    "between": null
+                }
+            },
+            "List Paragraph": {
+                "name": "List Paragraph",
+                "based_on": "Normal",
+                "next_paragraph_style": "Normal",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "paragraph_format": {
+                    "alignment": "left",
+                    "line_spacing": 1.5,
+                    "line_spacing_rule": "1.5line",
+                    "space_before": 0,
+                    "space_after": 0,
+                    "first_line_indent": 42.53,
+                    "left_indent": 0,
+                    "right_indent": 0
+                },
+                "border": {
+                    "top": null,
+                    "bottom": null,
+                    "left": null,
+                    "right": null,
+                    "between": null
+                }
+            },
+            "Technical_Drawing": {
+                "name": "Technical_Drawing",
+                "based_on": null,
+                "next_paragraph_style": "Technical_Drawing",
+                "font": {
+                    "name": "ISOCPEUR",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": true,
+                    "underline": false,
+                    "strike": false
+                },
+                "paragraph_format": {
+                    "alignment": "justify",
+                    "line_spacing": 1.5,
+                    "line_spacing_rule": "1.5line",
+                    "space_before": 0,
+                    "space_after": 0,
+                    "first_line_indent": 0,
+                    "left_indent": 0,
+                    "right_indent": 0
+                },
+                "border": {
+                    "top": null,
+                    "bottom": null,
+                    "left": null,
+                    "right": null,
+                    "between": null
+                }
+            },
+            "Title": {
+                "name": "Title",
+                "based_on": "Normal",
+                "next_paragraph_style": "Normal",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14,
+                    "color": "black",
+                    "bold": true,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "paragraph_format": {
+                    "alignment": "center",
+                    "line_spacing": 1.5,
+                    "line_spacing_rule": "1.5line",
+                    "space_before": 0,
+                    "space_after": 0,
+                    "first_line_indent": 0,
+                    "left_indent": 0,
+                    "right_indent": 0
+                },
+                "border": {
+                    "top": null,
+                    "bottom": null,
+                    "left": null,
+                    "right": null,
+                    "between": null
+                }
+            },
+            "Caption": {
+                "name": "Caption",
+                "based_on": "Normal",
+                "next_paragraph_style": "Normal",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "paragraph_format": {
+                    "alignment": "center",
+                    "line_spacing": 1.5,
+                    "line_spacing_rule": "1.5line",
+                    "space_before": 0,
+                    "space_after": 0,
+                    "first_line_indent": 0,
+                    "left_indent": 0,
+                    "right_indent": 0
+                },
+                "border": {
+                    "top": null,
+                    "bottom": null,
+                    "left": null,
+                    "right": null,
+                    "between": null
+                }
+            },
+            "Table Caption": {
+                "name": "Table Caption",
+                "based_on": "Caption",
+                "next_paragraph_style": "Normal",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "paragraph_format": {
+                    "alignment": "right",
+                    "line_spacing": 1.5,
+                    "line_spacing_rule": "1.5line",
+                    "space_before": 0,
+                    "space_after": 0,
+                    "first_line_indent": 0,
+                    "left_indent": 0,
+                    "right_indent": 0
+                },
+                "border": {
+                    "top": null,
+                    "bottom": null,
+                    "left": null,
+                    "right": null,
+                    "between": null
+                }
+            },
+            "Paragraph After The Table": {
+                "name": "Paragraph After The Table",
+                "based_on": "Normal",
+                "next_paragraph_style": "Normal",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "paragraph_format": {
+                    "alignment": "left",
+                    "line_spacing": 1.5,
+                    "line_spacing_rule": "1.5line",
+                    "space_before": 8.0,
+                    "space_after": 0,
+                    "first_line_indent": 0,
+                    "left_indent": 0,
+                    "right_indent": 0
+                },
+                "border": {
+                    "top": null,
+                    "bottom": null,
+                    "left": null,
+                    "right": null,
+                    "between": null
+                }
+            },
+            "Program Code Listing": {
+                "name": "Program Code Listing",
+                "based_on": "Normal",
+                "next_paragraph_style": "Program Code Listing",
+                "font": {
+                    "name": "Consolas",
+                    "size": 8.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "paragraph_format": {
+                    "alignment": "left",
+                    "line_spacing": 1.5,
+                    "line_spacing_rule": "1.5line",
+                    "space_before": 0,
+                    "space_after": 0,
+                    "first_line_indent": 0,
+                    "left_indent": 0,
+                    "right_indent": 0
+                },
+                "border": {
+                    "top": null,
+                    "bottom": null,
+                    "left": null,
+                    "right": null,
+                    "between": null
+                }
+            },
+            "Helper": {
+                "name": "Helper",
+                "based_on": "Normal",
+                "next_paragraph_style": "Helper",
+                "font": {
+                    "name": null,
+                    "size": 8.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "paragraph_format": {
+                    "alignment": "left",
+                    "line_spacing": 1.0,
+                    "line_spacing_rule": "1.5line",
+                    "space_before": 0,
+                    "space_after": 0,
+                    "first_line_indent": 0,
+                    "left_indent": 0,
+                    "right_indent": 0
+                },
+                "border": {
+                    "top": null,
+                    "bottom": null,
+                    "left": null,
+                    "right": null,
+                    "between": null
+                }
+            }
+        },
+        "character_styles": {
+            "Default Paragraph Font": {
+                "name": "Default Paragraph Font",
+                "based_on": "Normal",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                }
+            },
+            "Heading 1 Char": {
+                "name": "Heading 1 Char",
+                "based_on": "Default Paragraph Font",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": true,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                }
+            },
+            "Heading 2 Char": {
+                "name": "Heading 2 Char",
+                "based_on": "Default Paragraph Font",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": true,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                }
+            },
+            "hps": {
+                "name": "hps",
+                "based_on": "Default Paragraph Font",
+                "font": {
+                    "name": null,
+                    "size": null,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                }
+            },
+            "atn": {
+                "name": "atn",
+                "based_on": "Default Paragraph Font",
+                "font": {
+                    "name": null,
+                    "size": null,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                }
+            },
+            "Header Char": {
+                "name": "Header Char",
+                "based_on": "Default Paragraph Font",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                }
+            },
+            "Body Text Char": {
+                "name": "Body Text Char",
+                "based_on": "Default Paragraph Font",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                }
+            },
+            "Hyperlink": {
+                "name": "Hyperlink",
+                "based_on": "Default Paragraph Font",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": true,
+                    "strike": false
+                }
+            },
+            "Page Number": {
+                "name": "Page Number",
+                "based_on": "Default Paragraph Font",
+                "font": {
+                    "name": null,
+                    "size": null,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                }
+            },
+            "Title Char": {
+                "name": "Title Char",
+                "based_on": "Default Paragraph Font",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": true,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                }
+            },
+            "Caption Char": {
+                "name": "Caption Char",
+                "based_on": "Default Paragraph Font",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                }
+            },
+            "Program Code Listing Char": {
+                "name": "Program Code Listing Char",
+                "based_on": "Default Paragraph Font",
+                "font": {
+                    "name": "Consolas",
+                    "size": 8.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                }
+            },
+            "Helper Char": {
+                "name": "Helper Char",
+                "based_on": "Default Paragraph Font",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 8.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                }
+            }
+        },
+        "table_styles": {
+            "Normal Table": {
+                "name": "Normal Table",
+                "based_on": "Normal",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 10.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "table_properties": {
+                    "alignment": "left",
+                    "borders": {
+                        "top": null,
+                        "bottom": null,
+                        "left": null,
+                        "right": null,
+                        "inside_horizontal": null,
+                        "inside_vertical": null
+                    }
+                }
+            },
+            "Table Grid": {
+                "name": "Table Grid",
+                "based_on": "Normal Table",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "table_properties": {
+                    "alignment": "left",
+                    "borders": {
+                        "top": null,
+                        "bottom": null,
+                        "left": null,
+                        "right": null,
+                        "inside_horizontal": null,
+                        "inside_vertical": null
+                    }
+                }
+            }
+        },
+        "list_styles": {
+            "List Paragraph": {
+                "name": "List Paragraph",
+                "based_on": "Normal",
+                "next_paragraph_style": "Normal",
+                "font": {
+                    "name": "Times New Roman",
+                    "size": 14.0,
+                    "color": "black",
+                    "bold": false,
+                    "italic": false,
+                    "underline": false,
+                    "strike": false
+                },
+                "paragraph_format": {
+                    "alignment": "left",
+                    "line_spacing": 1.5,
+                    "line_spacing_rule": "1.5line",
+                    "space_before": 0,
+                    "space_after": 0,
+                    "first_line_indent": 42.53,
+                    "left_indent": 0,
+                    "right_indent": 0
+                }
+            }
+        }
+    }
+}
